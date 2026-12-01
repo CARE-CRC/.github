@@ -3,7 +3,7 @@
 <img src="https://raw.githubusercontent.com/CARE-CRC/.github/main/profile/assets/care-banner.svg" alt="C.A.R.E. — 以关怀为根，以证据为证" width="720" />
 
 <img src="https://img.shields.io/badge/中文-Chinese-e74c3c?style=for-the-badge" alt="中文" />
-[![EN English](https://img.shields.io/badge/EN-English-2ea043?style=for-the-badge)](https://github.com/CARE-CRC/.github/blob/main/README.md)
+[![EN English](https://img.shields.io/badge/EN-English-2ea043?style=for-the-badge)](https://github.com/CARE-CRC/.github/blob/main/profile/README.md)
 
 <br />
 
@@ -20,7 +20,7 @@
 
 ---
 
-> 🌐 **语言：** [英文](https://github.com/CARE-CRC/.github/blob/main/README.md) · 中文 · [组织主页](https://care-crc.github.io/) — 站点右上角可一键切换中英文
+> 🌐 **语言：** [英文](https://github.com/CARE-CRC/.github/blob/main/profile/README.md) · 中文 · [组织主页](https://care-crc.github.io/) — 站点右上角可一键切换中英文
 
 ---
 

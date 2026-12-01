@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/CARE-CRC/.github/main/profile/assets/care-banner.svg" alt="C.A.R.E. — Care as Root, Evidence as Proof" width="720" />
 
-[![中文 Chinese](https://img.shields.io/badge/中文-Chinese-e74c3c?style=for-the-badge)](https://github.com/CARE-CRC/.github/blob/main/README_CN.md)
+[![中文 Chinese](https://img.shields.io/badge/中文-Chinese-e74c3c?style=for-the-badge)](https://github.com/CARE-CRC/.github/blob/main/profile/README_CN.md)
 <img src="https://img.shields.io/badge/EN-English-2ea043?style=for-the-badge" alt="English" />
 
 <br />
@@ -20,7 +20,7 @@
 
 ---
 
-> 🌐 **Language:** English · [Chinese](https://github.com/CARE-CRC/.github/blob/main/README_CN.md) · [Organization Homepage](https://care-crc.github.io/) — use the toggle at the top-right of the site to switch languages
+> 🌐 **Language:** English · [Chinese](https://github.com/CARE-CRC/.github/blob/main/profile/README_CN.md) · [Organization Homepage](https://care-crc.github.io/) — use the toggle at the top-right of the site to switch languages
 
 ---
 

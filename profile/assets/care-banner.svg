@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1424"/><stop offset="1" stop-color="#070b16"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fb950"/><stop offset="1" stop-color="#39d0d8"/></linearGradient></defs>
+<rect width="1280" height="320" fill="url(#bg)"/>
+<g opacity=".25" stroke="#1f3547" stroke-width="1"><path d="M0 80H1280M0 160H1280M0 240H1280M160 0V320M320 0V320M480 0V320M640 0V320M800 0V320M960 0V320M1120 0V320"/></g>
+<path d="M150 44 L232 74 V154 C232 212 197 248 150 266 C103 248 68 212 68 154 V74 Z" fill="#0b1a12" stroke="url(#sh)" stroke-width="8" stroke-linejoin="round"/>
+<rect x="137" y="102" width="26" height="84" rx="5" fill="#3fb950"/>
+<rect x="108" y="131" width="84" height="26" rx="5" fill="#3fb950"/>
+<text x="288" y="150" font-family="Arial,Helvetica,sans-serif" font-size="80" font-weight="800" letter-spacing="6" fill="url(#sh)">C.A.R.E.</text>
+<text x="294" y="212" font-family="Arial,Helvetica,sans-serif" font-size="28" letter-spacing="2" fill="#93a1b8">Care as Root, Evidence as Proof</text>
+<text x="294" y="256" font-family="Noto Sans CJK SC,Noto Serif CJK SC,sans-serif" font-size="20" letter-spacing="2" fill="#3fb950">以关怀为根 · 以证据为证</text>
+</svg>

@@ -2,8 +2,8 @@
 
 <img src="https://raw.githubusercontent.com/CARE-CRC/.github/main/profile/assets/care-banner.svg" alt="C.A.R.E. — 以关怀为根，以证据为证" width="720" />
 
-<img src="https://img.shields.io/badge/中文-Chinese-e74c3c?style=for-the-badge" alt="中文" />
-[![EN English](https://img.shields.io/badge/EN-English-2ea043?style=for-the-badge)](https://github.com/CARE-CRC/.github/blob/main/profile/README.md)
+<a href="https://github.com/CARE-CRC/.github/blob/main/profile/README.md"><img src="https://img.shields.io/badge/EN-English-2ea043?style=for-the-badge" alt="English" /></a>
+<a href="https://github.com/CARE-CRC/.github/blob/main/profile/README_CN.md"><img src="https://img.shields.io/badge/中文-Chinese-e74c3c?style=for-the-badge" alt="中文" /></a>
 
 <br />
 
